@@ -5,7 +5,7 @@
 **It contains no real Amex customers.** Use it only to check that the code runs. Never quote a score from it.
 
 ## Real data: get it from Kaggle
-The real files are about 50 GB (train 16 GB, test 34 GB) and need your own Kaggle account, so they aren't in this zip.
+The real files are about 50 GB (train 16 GB, test 34 GB) and need your own Kaggle account, so they aren't included here.
 
 **On Kaggle (recommended, no download)**
 1. Open https://www.kaggle.com/competitions/amex-default-prediction and accept the rules (Late Submission or Rules tab).

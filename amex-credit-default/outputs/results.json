@@ -1,0 +1,110 @@
+{
+  "data": "SYNTHETIC SAMPLE - scores are meaningless",
+  "customers": 3000,
+  "features": 897,
+  "cv": {
+    "Logistic regression": {
+      "folds": [
+        0.53837,
+        0.44785,
+        0.52907,
+        0.53525,
+        0.59617
+      ],
+      "mean": 0.5293425400783056,
+      "std": 0.047379066633087746
+    },
+    "LGBM: latest only": {
+      "folds": [
+        0.62446,
+        0.66796,
+        0.62521,
+        0.61425,
+        0.65351
+      ],
+      "mean": 0.6370766344582288,
+      "std": 0.020221743942864592
+    },
+    "LGBM: + n_statements": {
+      "folds": [
+        0.62143,
+        0.66243,
+        0.64144,
+        0.65615,
+        0.65948
+      ],
+      "mean": 0.6481857259392146,
+      "std": 0.01519884770253225
+    },
+    "LightGBM: all features": {
+      "folds": [
+        0.65319,
+        0.62865,
+        0.6034,
+        0.64382,
+        0.66435
+      ],
+      "mean": 0.6386825942156373,
+      "std": 0.021171486287590722
+    },
+    "XGBoost: all features": {
+      "folds": [
+        0.65221,
+        0.6487,
+        0.61421,
+        0.67656,
+        0.64791
+      ],
+      "mean": 0.6479173726372975,
+      "std": 0.019876298446267416
+    }
+  },
+  "holdout": {
+    "amex": 0.6368028791939762,
+    "auc": 0.9083407921235176,
+    "amex_se": 0.037548672263089264
+  },
+  "n_trees": 153,
+  "lgb_params": {
+    "objective": "binary",
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "min_child_samples": 100,
+    "colsample_bytree": 0.4,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "reg_lambda": 1.0,
+    "n_estimators": 5000,
+    "random_state": 42,
+    "verbose": -1,
+    "deterministic": true,
+    "force_col_wise": true
+  },
+  "business": {
+    "gain_good": 150,
+    "loss_bad": 3000,
+    "cutoff_pd": 0.047619047619047616,
+    "table": {
+      "Approve everyone (CV)": {
+        "profit per 1,000 applicants": 91730.72050004224,
+        "approval rate": 1.0,
+        "default rate among approved": 0.018498183968240562
+      },
+      "Logistic regression (CV)": {
+        "profit per 1,000 applicants": 107441.50688402737,
+        "approval rate": 0.8575893234225863,
+        "default rate among approved": 0.007846613480416298
+      },
+      "LightGBM (CV)": {
+        "profit per 1,000 applicants": 117661.96469296393,
+        "approval rate": 0.9085789903426528,
+        "default rate among approved": 0.006507592190889371
+      },
+      "LightGBM (holdout)": {
+        "profit per 1,000 applicants": 117852.31877532644,
+        "approval rate": 0.9085997298514182,
+        "default rate among approved": 0.006442021803766105
+      }
+    }
+  }
+}
