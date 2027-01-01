@@ -2,13 +2,9 @@
 
 Predicts whether a credit card customer will default, then turns the prediction into an approve / decline decision.
 
-**Status:** code complete and tested on synthetic data. **Real results: not run yet.** Fill in the table below from `outputs/results.json`.
-
-| Model | 5-fold CV | Holdout |
-|---|---|---|
-| Logistic regression | _to fill_ | |
-| XGBoost | _to fill_ | |
-| LightGBM (final) | _to fill_ | _to fill_ |
+**Status:** the pipeline runs from start to finish on a small synthetic sample. It has not been run on the real Amex data
+(about 50 GB) yet, so there are no real scores. Numbers in the notebook come from random data and only show that the
+code works.
 
 ## Run it
 - **Quick test (about 1 minute):** `pip install -r requirements.txt`, then open `notebooks/amex_credit_default.ipynb` and Run All. It uses the synthetic sample.
